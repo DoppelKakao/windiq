@@ -2,7 +2,7 @@
 # One image for api (uvicorn), worker (python -m windiq.worker) and migrations (alembic).
 
 # Base images are pinned by digest (tag kept for readability); Dependabot (docker) bumps both.
-FROM ghcr.io/astral-sh/uv:0.9.7-python3.13-bookworm-slim@sha256:ae055990dae40ccb524865adc75c2680eb963a6ef76c01bf65f96f1f6693f314 AS build
+FROM ghcr.io/astral-sh/uv:0.9.30-python3.13-bookworm-slim@sha256:531f855bda2c73cd6ef67d56b733b357cea384185b3022bd09f05e002cd144ca AS build
 ENV UV_COMPILE_BYTECODE=1 \
     UV_LINK_MODE=copy \
     UV_PYTHON_DOWNLOADS=never \
